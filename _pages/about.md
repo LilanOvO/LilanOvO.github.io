@@ -28,19 +28,20 @@ My goal is to help build safer, more reliable, and more trustworthy intelligent 
   <span class="research-tag">Jailbreak Red-Teaming</span>
 </div>
 
-{% comment %}
 <span class='anchor' id='news'></span>
 # 🔥 News
 - 🎉 **2026.12.17**: Three of our papers, **DARWIN**, **PRISM**, and **TRACE**, were accepted to **ICLR 2027**.
+- 🎉 **2026.08.21**: **DataShield: Uncovering Risky Fine-Tuning Data Across LLMs Through Consensus Subspace Alignment** was accepted to EMNLP 2026.
+- 🎉 **2026.04.06**: **Towards Identification and Intervention of Safety-Critical Parameters in Large Language Models** was accepted to ACL 2026 Findings.
+- 🥳 **2025.11.08**: **MAJIC: Markovian Adaptive Jailbreaking via Iterative Composition of Diverse Innovative Strategies** was accepted to AAAI 2026.
+
+{% comment %}
 - **2026.12.07**: Our paper **Beyond Steering Vectors: Linear-to-Nonlinear Subspace Transformation for Inference-Time VLM Safety** is available on arXiv.
 - **2026.12.03**: Our paper **Safety-Critical Parameters in LLMs and MLLMs: Identification, Characterization, and Intervention** is available on arXiv.
 - **2026.11.10**: Our paper **TreeAgent: Structure-Aware Memory Agent for Processing Long Hierarchical Data** is available on arXiv.
 - **2026.10.06**: Our paper **ASCENT: First-Order Optimal Fine-Tuning with Recalibration for Safety–Utility Co-Enhancement** is available on arXiv.
-- 🎉 **2026.08.21**: **DataShield: Uncovering Risky Fine-Tuning Data Across LLMs Through Consensus Subspace Alignment** was accepted to EMNLP 2026.
 - **2026.07.22**: Our paper **DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection** is available on arXiv.
 - **2026.05.29**: Our paper **TRACE: Task-Aware Adaptive Self-Evolving Agentic Jailbreaking** is available on arXiv.
-- 🎉 **2026.04.06**: **Towards Identification and Intervention of Safety-Critical Parameters in Large Language Models** was accepted to ACL 2026 Findings.
-- 🥳 **2025.11.08**: **MAJIC: Markovian Adaptive Jailbreaking via Iterative Composition of Diverse Innovative Strategies** was accepted to AAAI 2026.
 {% endcomment %}
 
 <span class='anchor' id='publications'></span>
