@@ -8,7 +8,7 @@ basics:
   github: "https://github.com/LilanOvO"
   scholar: "https://scholar.google.com/citations?user=KacN-IMAAAAJ&hl=en"
   summary: "I study how to make large language models safer and more reliable, with a focus on safety alignment, jailbreak red-teaming, and efficient post-training for LLMs and agents."
-  updated: "August 2026"
+  updated: "December 2026"
 
 interests:
   - "LLM Safety"
@@ -34,6 +34,39 @@ research_experience:
     detail: "Contributed to 1024-GPU training, safety-data construction, safety-oriented supervised fine-tuning, and scalable deployment for a safety-enhanced reasoning LLM."
 
 publications:
+  - status: "accepted"
+    title: "DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection"
+    paper_url: "https://arxiv.org/abs/2607.19829"
+    authors: '<strong>Weiwei Qi</strong>, Zefeng Wu, Zhilin Guo, Tianhang Zheng, Chaochao Lu, Liang He, Zhan Qin, Kui Ren'
+    venue: "ICLR 2027 (CCF-A)"
+    resources:
+      - label: "arXiv"
+        url: "https://arxiv.org/abs/2607.19829"
+        badge: "https://img.shields.io/badge/arXiv-2607.19829-b31b1b.svg"
+      - label: "Code"
+        url: "https://github.com/ZJU-LLM-Safety/DARWIN"
+        badge: "https://img.shields.io/badge/Code-GitHub-black.svg?logo=github"
+  - status: "accepted"
+    title: "PRISM: Principal-Residual Activation Sparsity via Structure-Aware Budget Allocation for Efficient LLM Inference"
+    paper_url: "https://openreview.net/pdf?id=MOXMLB8vi3"
+    authors: 'Xiangkun Yu*, <strong>Weiwei Qi*</strong>, Kun Yang, Kui Ren'
+    venue: "ICLR 2027 (CCF-A)"
+    resources:
+      - label: "OpenReview PDF"
+        url: "https://openreview.net/pdf?id=MOXMLB8vi3"
+        badge: "https://img.shields.io/badge/OpenReview-PDF-24577a.svg"
+  - status: "accepted"
+    title: "TRACE: Task-Aware Adaptive Self-Evolving Agentic Jailbreaking"
+    paper_url: "https://arxiv.org/abs/2605.30883"
+    authors: 'Churui Zeng*, Kedong Xiu*, <strong>Weiwei Qi</strong>, Yuqi Hao, Chaochao Lu, Liang He, Zhan Qin, Tianhang Zheng†'
+    venue: "ICLR 2027 (CCF-A)"
+    resources:
+      - label: "arXiv"
+        url: "https://arxiv.org/abs/2605.30883"
+        badge: "https://img.shields.io/badge/arXiv-2605.30883-b31b1b.svg"
+      - label: "Code"
+        url: "https://github.com/ZJU-LLM-Safety/TRACE"
+        badge: "https://img.shields.io/badge/Code-GitHub-black.svg?logo=github"
   - status: "accepted"
     title: "DataShield: Uncovering Risky Fine-Tuning Data Across LLMs Through Consensus Subspace Alignment"
     paper_url: "https://arxiv.org/abs/2607.15081"
@@ -115,30 +148,6 @@ publications:
       - label: "Code"
         url: "https://github.com/ZJU-LLM-Safety/ASCENT"
         badge: "https://img.shields.io/badge/Code-GitHub-black.svg?logo=github"
-  - status: "preprint"
-    title: "DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection"
-    paper_url: "https://arxiv.org/abs/2607.19829"
-    authors: '<strong>Weiwei Qi</strong>, Zefeng Wu, Zhilin Guo, Tianhang Zheng, Chaochao Lu, Liang He, Zhan Qin, Kui Ren'
-    venue: "arXiv 2026"
-    resources:
-      - label: "arXiv"
-        url: "https://arxiv.org/abs/2607.19829"
-        badge: "https://img.shields.io/badge/arXiv-2607.19829-b31b1b.svg"
-      - label: "Code"
-        url: "https://github.com/ZJU-LLM-Safety/DARWIN"
-        badge: "https://img.shields.io/badge/Code-GitHub-black.svg?logo=github"
-  - status: "preprint"
-    title: "TRACE: Task-Aware Adaptive Self-Evolving Agentic Jailbreaking"
-    paper_url: "https://arxiv.org/abs/2605.30883"
-    authors: 'Churui Zeng*, Kedong Xiu*, <strong>Weiwei Qi</strong>, Yuqi Hao, Chaochao Lu, Liang He, Zhan Qin, Tianhang Zheng†'
-    venue: "arXiv 2026"
-    resources:
-      - label: "arXiv"
-        url: "https://arxiv.org/abs/2605.30883"
-        badge: "https://img.shields.io/badge/arXiv-2605.30883-b31b1b.svg"
-      - label: "Code"
-        url: "https://github.com/ZJU-LLM-Safety/TRACE"
-        badge: "https://img.shields.io/badge/Code-GitHub-black.svg?logo=github"
 
 projects:
   - title: "Auto-Resubmit"
@@ -183,6 +192,15 @@ online_resume:
       content: "浙江大学 | 计算机学院 | 网络空间安全专业"
   coursework: "线性代数（98）、C++程序设计（97）、算法设计与分析（93）、自然语言处理（92）、人工智能安全（94）、人工智能算法与系统（96）"
   research:
+    - title: "DARWIN：大模型越狱攻击与安全护栏协同进化（第一作者）"
+      venue: "ICLR 2027（CCF-A）"
+      detail: "针对固定护栏难以应对新型越狱攻击的问题，提出攻击者与护栏协同进化框架。攻击者根据反馈调整策略组合，护栏利用持续生成的对抗样本在线训练，学习区分伪装请求中的真实意图。"
+    - title: "PRISM：基于主成分与残差分解的大模型稀疏推理（共同第一作者）"
+      venue: "ICLR 2027（CCF-A）"
+      detail: "将激活分解为低维主成分和残差，保留主成分，仅对残差进行稀疏化。根据各模块对误差的敏感度分配计算预算，并用 Triton 内核融合残差筛选与权重加载，无需额外训练即可加速推理。"
+    - title: "TRACE：面向智能体的任务感知自进化越狱评测（第三作者）"
+      venue: "ICLR 2027（CCF-A）"
+      detail: "将复杂任务拆分为保留依赖关系的子任务，根据环境、工具和执行反馈定位失败步骤并调整策略。以智能体的实际任务执行情况评估安全风险，覆盖多轮交互和工具调用。"
     - title: "基于共识子空间对齐的大语言模型微调数据安全研究（共同第一作者）"
       venue: "EMNLP 2026 Main（CCF-B/THU-A）"
       detail: "针对下游微调可能削弱模型安全能力的问题，提出 DataShield 框架，在多个安全对齐模型上构建共识安全与不安全子空间，以可迁移的风险评分识别高风险样本和响应片段。该方法支持样本过滤与片段级掩码，在保持下游效用的同时提升不同模型上的微调安全性。"
