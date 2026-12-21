@@ -28,6 +28,7 @@ My goal is to help build safer, more reliable, and more trustworthy intelligent 
   <span class="research-tag">Jailbreak Red-Teaming</span>
 </div>
 
+{% comment %}
 <span class='anchor' id='news'></span>
 # 🔥 News
 - 🎉 **2026.12.17**: Three of our papers, **DARWIN**, **PRISM**, and **TRACE**, were accepted to **ICLR 2027**.
@@ -40,6 +41,7 @@ My goal is to help build safer, more reliable, and more trustworthy intelligent 
 - **2026.05.29**: Our paper **TRACE: Task-Aware Adaptive Self-Evolving Agentic Jailbreaking** is available on arXiv.
 - 🎉 **2026.04.06**: **Towards Identification and Intervention of Safety-Critical Parameters in Large Language Models** was accepted to ACL 2026 Findings.
 - 🥳 **2025.11.08**: **MAJIC: Markovian Adaptive Jailbreaking via Iterative Composition of Diverse Innovative Strategies** was accepted to AAAI 2026.
+{% endcomment %}
 
 <span class='anchor' id='publications'></span>
 # 📝 Publications
