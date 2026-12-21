@@ -125,6 +125,27 @@ publications:
         url: "https://doi.org/10.1109/Trustcom66490.2025.00079"
         badge: "https://img.shields.io/badge/DOI-10.1109%2FTrustcom66490.2025.00079-0b6e4f.svg"
   - status: "preprint"
+    title: "Beyond Steering Vectors: Linear-to-Nonlinear Subspace Transformation for Inference-Time VLM Safety"
+    paper_url: "https://arxiv.org/abs/2612.10652"
+    authors: 'Kedong Xiu, <strong>Weiwei Qi</strong>, Tianhang Zheng†, Dongrui Liu, Xiang Wang, Zhan Qin, Kui Ren'
+    venue: "arXiv 2026"
+    resources:
+      - label: "arXiv"
+        url: "https://arxiv.org/abs/2612.10652"
+        badge: "https://img.shields.io/badge/arXiv-2612.10652-b31b1b.svg"
+  - status: "preprint"
+    title: "Safety-Critical Parameters in LLMs and MLLMs: Identification, Characterization, and Intervention"
+    paper_url: "https://arxiv.org/abs/2612.05693"
+    authors: 'Zefeng Wu*, <strong>Weiwei Qi*</strong>, Wei Gu, Tianhang Zheng†, Zikang Zhang, Xiaojun Jia, Zhan Qin, Kui Ren'
+    venue: "arXiv 2026"
+    resources:
+      - label: "arXiv"
+        url: "https://arxiv.org/abs/2612.05693"
+        badge: "https://img.shields.io/badge/arXiv-2612.05693-b31b1b.svg"
+      - label: "Code"
+        url: "https://github.com/ZJU-LLM-Safety/NC-MSI"
+        badge: "https://img.shields.io/badge/Code-GitHub-black.svg?logo=github"
+  - status: "preprint"
     title: "TreeAgent: Structure-Aware Memory Agent for Processing Long Hierarchical Data"
     paper_url: "https://arxiv.org/abs/2611.13946"
     authors: 'Wei Gu, <strong>Weiwei Qi</strong>, Jiajun Tang, Tianhang Zheng, Bo Chen, Zhibo Zhang, Jinfei Liu, Kui Ren'
